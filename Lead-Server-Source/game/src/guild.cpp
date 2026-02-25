@@ -1439,27 +1439,7 @@ int CGuild::GetSkillLevel(DWORD vnum)
 
 void CGuild::UpdateSkill(BYTE skill_point, BYTE* skill_levels)
 {
-	//int iDefMoreBonus = 0;
-	//int iAttMoreBonus = 0;
-
 	m_data.skill_point = skill_point;
-	/*if (skill_levels[GUILD_SKILL_GAHO - GUILD_SKILL_START]!=GetSkillLevel(GUILD_SKILL_GAHO))
-	  {
-	  iDefMoreBonus = skill_levels[GUILD_SKILL_GAHO - GUILD_SKILL_START]-GetSkillLevel(GUILD_SKILL_GAHO);
-	  }
-	  if (skill_levels[GUILD_SKILL_HIM - GUILD_SKILL_START]!=GetSkillLevel(GUILD_SKILL_HIM))
-	  {
-	  iAttMoreBonus = skill_levels[GUILD_SKILL_HIM  - GUILD_SKILL_START]-GetSkillLevel(GUILD_SKILL_HIM);
-	  }
-
-	  if (iDefMoreBonus || iAttMoreBonus)
-	  {
-	  for (TGuildMemberOnlineContainer::iterator it = m_memberOnline.begin(); it != m_memberOnline.end(); ++it)
-	  {
-	  (*it)->PointChange(POINT_ATT_GRADE, iAttMoreBonus);
-	  (*it)->PointChange(POINT_DEF_GRADE, iDefMoreBonus);
-	  }
-	  }*/
 
 	thecore_memcpy(m_data.abySkill, skill_levels, sizeof(BYTE) * GUILD_SKILL_COUNT);
 	ComputeGuildPoints();

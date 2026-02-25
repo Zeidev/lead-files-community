@@ -546,7 +546,6 @@ void CHARACTER::RewardGold(LPCHARACTER pkAttacker)
 		iPercent = ((iGoldPercent * PERCENT_LVDELTA_BOSS(pkAttacker->GetLevel(), GetLevel())) / 100);
 	else
 		iPercent = ((iGoldPercent * PERCENT_LVDELTA(pkAttacker->GetLevel(), GetLevel())) / 100);
-	//int iPercent = CALCULATE_VALUE_LVDELTA(pkAttacker->GetLevel(), GetLevel(), iGoldPercent);
 
 	if (number(1, 100) > iPercent)
 		return;
@@ -2793,7 +2792,6 @@ void CHARACTER::Dead(LPCHARACTER pkKiller, bool bImmediateDead)
 
 					case SKILL_YEONSA:	// speaker
 						{
-							//int iUseArrow = 2 + (m_me->GetSkillPower(SKILL_YEONSA) *6/100);
 							int iUseArrow = 1;
 
 							// When calculating only the total

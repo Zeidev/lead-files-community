@@ -190,9 +190,6 @@ LPITEM ITEM_MANAGER::CreateItem(DWORD vnum, DWORD count, DWORD id, bool bTryMagi
 				item->SetSocket(ITEM_SOCKET_UNIQUE_REMAIN_TIME, item->GetValue(0)); // game time unique
 			else
 			{
-				//int globalTime = get_global_time();
-				//int lastTime = item->GetValue(0);
-				//int endTime = get_global_time() + item->GetValue(0);
 				item->SetSocket(ITEM_SOCKET_UNIQUE_REMAIN_TIME, get_global_time() + item->GetValue(0)); // Real-time unique
 			}
 		}
@@ -1062,7 +1059,6 @@ bool ITEM_MANAGER::GetDropPct(LPCHARACTER pkChr, LPCHARACTER pkKiller, OUT int& 
 		int percent_mid;
 		int mid;
 		int percent_high;
-		//int level_range;
 		bool alive;
 
 		DropEvent_RefineBox()
@@ -1072,7 +1068,6 @@ bool ITEM_MANAGER::GetDropPct(LPCHARACTER pkChr, LPCHARACTER pkKiller, OUT int& 
 			percent_mid =  100;
 			mid = 45;
 			percent_high =  100;
-			//level_range = 10;
 			alive = false;
 		}
 	} gs_dropEvent_refineBox;

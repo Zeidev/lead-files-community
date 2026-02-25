@@ -987,7 +987,6 @@ struct FuncSplashDamage
 		m_pkSk->SetPointVar("odef", m_pkChr->GetPoint(POINT_DEF_GRADE) - m_pkChr->GetPoint(POINT_DEF_GRADE_BONUS));
 		m_pkSk->SetPointVar("horse_level", m_pkChr->GetHorseLevel());
 
-		//int iPenetratePct = (int)(1 + k*4);
 		bool bIgnoreDefense = false;
 
 		if (IS_SET(m_pkSk->dwFlag, SKILL_FLAG_PENETRATE))
